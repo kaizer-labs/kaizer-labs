@@ -8,6 +8,12 @@ Backend/platform engineering lead in San Jose, CA. I build reliable, high-throug
 | --- |
 | This GitHub profile is for open-source and public project work. Most of my day-to-day contribution history lives on my work GitHub account: [github.com/kaizerc](https://github.com/kaizerc), where private organization repositories hold the bulk of my commit graph. |
 
+## Contribution History Context
+
+![kaizerc 2026 contribution chart](assets/kaizerc-contributions-2026.png)
+
+![kaizerc 2025 contribution chart](assets/kaizerc-contributions-2025.png)
+
 ## What I Work On
 
 - Backend and platform architecture for performance-critical workflows.
