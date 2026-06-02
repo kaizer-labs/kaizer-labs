@@ -1,29 +1,4 @@
-<div align="center">
-
 # Kaizer Charania
-
-### Backend and platform engineering lead for reliable, high-throughput systems
-
-I build production systems where latency, correctness, scale, and delivery quality all matter at once.
-
-<p>
-  <a href="https://kaizer-labs.github.io/">
-    <img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-kaizer--labs.github.io-0f172a?style=for-the-badge&logo=githubpages&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/kaizercharania11/">
-    <img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Kaizer%20Charania-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://github.com/kaizerc">
-    <img alt="Work GitHub" src="https://img.shields.io/badge/Work%20GitHub-kaizerc-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="mailto:kaizercharania11@gmail.com">
-    <img alt="Email" src="https://img.shields.io/badge/Email-kaizercharania11%40gmail.com-b91c1c?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
-
-![Profile Views](https://komarev.com/ghpvc/?username=kaizerc&color=blueviolet&style=for-the-badge)
-
-</div>
 
 <table>
   <tr>
@@ -35,6 +10,21 @@ I build production systems where latency, correctness, scale, and delivery quali
     </td>
   </tr>
 </table>
+
+### Backend and platform engineering lead for reliable, high-throughput systems
+
+I build production systems where latency, correctness, scale, and delivery quality all matter at once. 
+</br>
+![Profile Views](https://komarev.com/ghpvc/?username=kaizerc&color=blueviolet&style=for-the-badge)
+
+| Link | Destination |
+| --- | --- |
+| Portfolio | [kaizer-labs.github.io](https://kaizer-labs.github.io/) |
+| LinkedIn | [linkedin.com/in/kaizercharania11](https://www.linkedin.com/in/kaizercharania11/) |
+| Work GitHub | [github.com/kaizerc](https://github.com/kaizerc) |
+| Email | [kaizercharania11@gmail.com](mailto:kaizercharania11@gmail.com) |
+
+
 
 ## Contribution History
 
