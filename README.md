@@ -4,6 +4,10 @@ Backend/platform engineering lead in San Jose, CA. I build reliable, high-throug
 
 [Portfolio](https://kaizer-labs.github.io/) | [LinkedIn](https://www.linkedin.com/in/kaizercharania11/) | [GitHub](https://github.com/kaizerc) | [Email](mailto:kaizercharania11@gmail.com)
 
+| Open-source profile |
+| --- |
+| This GitHub profile is for open-source and public project work. Most of my day-to-day contribution history lives on my work GitHub account: [github.com/kaizerc](https://github.com/kaizerc), where private organization repositories hold the bulk of my commit graph. |
+
 ## What I Work On
 
 - Backend and platform architecture for performance-critical workflows.
